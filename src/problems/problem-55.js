@@ -27,16 +27,13 @@
  * Timebox: 20 minutes or less.
  */
 export function isProdUrl(url) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return url.slice(0,13) === 'https://prod.';
 }
 
 export function isQaTicket(ticketKey) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return ticketKey.slice(0,3) === 'QA-';
 }
 
 export function isRegressionBug(summary) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return summary.slice(0,12) === '[Regression]';
 }
