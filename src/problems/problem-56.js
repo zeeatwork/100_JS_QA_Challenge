@@ -24,16 +24,14 @@
  * Timebox: 20 minutes or less.
  */
 export function parseDurationMs(text) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return parseInt(text.slice(0, -2));
 }
 
 export function parseStoryPoints(estimate) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  const points = parseInt(estimate, 10);
+  return points;
 }
 
 export function getMajorVersion(fixVersion) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return parseInt(fixVersion);
 }
