@@ -9,6 +9,6 @@
  * Timebox: 20 minutes or less.
  */
 export function isLongRunning(duration) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  const durationFloor = 30;
+  return duration > durationFloor;
 }
