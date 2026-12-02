@@ -24,16 +24,16 @@
  * Timebox: 20 minutes or less.
  */
 export function getSlowestDuration(a, b, c) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return Math.max(a, b, c);
 }
 
 export function atLeastOneWorker(requested) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  let minimum_value = 1;
+  return Math.max(minimum_value, requested);
 }
 
 export function getOverrunMs(budgetMs, actualMs) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  const minimum_overrun = 0;
+  let actualOverrun = actualMs - budgetMs;
+  return Math.max(minimum_overrun, actualOverrun);
 }
