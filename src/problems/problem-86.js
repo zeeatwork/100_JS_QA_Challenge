@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function selectWorkerCount(workers) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return workers ??= 1
 }

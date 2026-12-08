@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function isWithinDuration(duration) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return (duration >= 1 && duration <= 10)
 }

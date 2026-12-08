@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function isRetryableStatus(status) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return status == 'failed' || status == 'timed-out'
 }

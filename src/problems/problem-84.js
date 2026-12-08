@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function isHealthy(errorCount, status) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return (errorCount === 0 && status == 'up')
 }
