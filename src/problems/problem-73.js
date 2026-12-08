@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function absoluteDelta(left, right) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return Math.abs(left - right)
 }

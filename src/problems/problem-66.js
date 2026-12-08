@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function trimTicket(ticketKey) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return ticketKey.trim()
 }

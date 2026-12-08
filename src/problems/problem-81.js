@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function canDeploy(testsPassed, approval) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return (testsPassed && approval);
 }

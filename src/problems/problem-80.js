@@ -9,6 +9,5 @@
  * Timebox: 20 minutes or less.
  */
 export function isPositiveFinite(value) {
-  // TODO: Replace this with your solution.
-  throw new Error('Not implemented');
+  return (Number.isFinite(value) && value > 0)
 }
